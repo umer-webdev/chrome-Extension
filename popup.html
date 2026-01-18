@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Color Picker</h1>
+        </header>
+        
+        <main>
+            <div class="picker-section">
+                <button id="pick-btn" class="btn-primary">
+                    <span class="icon">🖌️</span> Pick Color
+                </button>
+            </div>
+
+            <div id="result-section" class="hidden">
+                <div class="color-display">
+                    <div id="color-box" class="color-box"></div>
+                    <span id="color-code" class="color-code">#FFFFFF</span>
+                </div>
+                <div id="copy-status" class="status-msg"></div>
+            </div>
+
+            <div class="history-section">
+                <h2>Recent Colors</h2>
+                <ul id="color-history" class="history-list">
+                    <!-- History items will be injected here -->
+                    <li class="empty-msg">No colors picked yet.</li>
+                </ul>
+                <button id="clear-history" class="btn-text">Clear History</button>
+            </div>
+        </main>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
